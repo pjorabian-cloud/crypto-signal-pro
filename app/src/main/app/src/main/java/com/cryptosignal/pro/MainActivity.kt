@@ -20,7 +20,6 @@ class MainActivity : Activity() {
         crashFile = File(filesDir, "crash_log.txt")
 
         // ذخیره خطاهای پیش‌بینی‌نشده
-        val oldHandler = Thread.getDefaultUncaughtExceptionHandler()
 
         Thread.setDefaultUncaughtExceptionHandler { thread, error ->
             try {
